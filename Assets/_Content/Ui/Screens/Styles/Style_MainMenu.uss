@@ -1,0 +1,53 @@
+.NewGameBtn {
+    font-size: 46px;
+    -unity-text-align: upper-center;
+}
+
+.NewGameBtn:hover {
+    font-size: 46px;
+    -unity-font-style: normal;
+    color: rgb(255, 0, 0);
+}
+
+.NewGameBtn:active {
+    font-size: 46px;
+    -unity-font-style: bold;
+    color: rgb(34, 34, 34);
+}
+
+.lb_background {
+    width: 400px;
+    height: 600px;
+    background-color: rgb(161, 161, 161);
+    margin-left: 13px;
+    flex-shrink: 0;
+}
+
+.lb_icon {
+    background-color: rgb(255, 157, 157);
+    -unity-background-scale-mode: scale-to-fit;
+    flex-grow: 1;
+    -unity-slice-left: 0;
+    -unity-slice-top: 0;
+    -unity-slice-right: 0;
+    -unity-slice-bottom: 0;
+    margin-top: -102px;
+}
+
+.lb_caption {
+    font-size: 42px;
+    position: absolute;
+    bottom: 0;
+    align-self: auto;
+    align-items: auto;
+    left: 0;
+    right: 0;
+    -unity-text-align: upper-center;
+    margin-bottom: 51px;
+}
+
+.scroll_space {
+    width: 1000px;
+    flex-shrink: 0;
+    background-color: rgb(86, 86, 86);
+}

@@ -1,0 +1,5 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="Ui_LoadScreen" style="flex-grow: 1; align-self: stretch; justify-content: flex-end; background-color: rgb(28, 28, 28);">
+        <ui:ProgressBar value="22.1" style="bottom: 70px;" />
+    </ui:VisualElement>
+</ui:UXML>

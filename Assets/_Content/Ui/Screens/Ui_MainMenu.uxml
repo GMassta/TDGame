@@ -1,0 +1,12 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Content/Ui/Screens/Styles/Style_MainMenu.uss?fileID=7433441132597879392&amp;guid=7ca6e80653da5c54bbd9d6e6559a7e5d&amp;type=3#Style_MainMenu"/>
+    <ui:VisualElement style="flex-grow: 1; background-color: rgb(93, 93, 93);">
+        <ui:VisualElement style="flex-grow: 0; height: 200px; align-items: center; align-self: center; justify-content: center;">
+            <ui:Label text="Select Level" name="Label" style="align-self: center; font-size: 48px; -unity-font-definition: url(&quot;project://database/Assets/_Content/CGI/Fonts/GMASSTA.OTF?fileID=12800000&amp;guid=29952aa99d47d394c9a53a907bb60d05&amp;type=3#GMASSTA&quot;);"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="LevelsArea" style="flex-grow: 1; justify-content: center;">
+            <ui:ScrollView mode="Horizontal" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Hidden" touch-scroll-type="Elastic" horizontal-page-size="-1" name="ScrollView" elasticity="0.34"/>
+        </ui:VisualElement>
+        <ui:VisualElement style="flex-grow: 0; height: 200px;"/>
+    </ui:VisualElement>
+</ui:UXML>

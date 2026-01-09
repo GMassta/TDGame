@@ -1,0 +1,33 @@
+:root {
+}
+
+.side_panel {
+    width: 174px;
+    background-color: rgba(45, 45, 45, 0.53);
+}
+
+.top_panel {
+    background-color: rgba(47, 47, 47, 0.5);
+    width: 1155px;
+    height: 148px;
+    border-bottom-left-radius: 60px;
+    border-bottom-right-radius: 60px;
+    align-items: center;
+}
+
+.top_btn {
+    width: 120px;
+    height: 120px;
+    border-top-left-radius: 116px;
+    border-top-right-radius: 116px;
+    border-bottom-right-radius: 116px;
+    border-bottom-left-radius: 116px;
+    background-color: rgb(255, 255, 255);
+    -unity-background-image-tint-color: rgb(49, 49, 49);
+    background-size: 50% 50%;
+}
+
+.top_btn:hover {
+    background-color: rgb(255, 102, 102);
+    scale: 0.95 0.95;
+}

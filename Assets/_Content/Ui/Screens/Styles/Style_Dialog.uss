@@ -1,0 +1,85 @@
+.dg_background {
+    background-color: rgba(43, 43, 43, 0.9);
+    justify-content: center;
+}
+
+.dg_character {
+    position: absolute;
+    bottom: 0;
+    width: 876px;
+    height: 1092px;
+    background-color: rgb(121, 158, 255);
+    left: auto;
+    right: auto;
+}
+
+.dg_message {
+    font-size: 41px;
+    text-overflow: ellipsis;
+    white-space: normal;
+    margin-left: 58px;
+    margin-right: 58px;
+    -unity-font-style: normal;
+    -unity-font-definition: url("project://database/Assets/UI%20Toolkit/UnityThemes/UnityDefaultRuntimeTheme.tss?fileID=2230732570650464555&guid=0e2bbb152e4958a40892cbaed91db0b4&type=3#NotInter-Regular");
+    -unity-text-align: upper-left;
+}
+
+.dg_caption {
+    font-size: 72px;
+    -unity-font-style: bold;
+    -unity-font-definition: url("project://database/Assets/_Content/CGI/Fonts/GMASSTA.OTF?fileID=12800000&guid=29952aa99d47d394c9a53a907bb60d05&type=3#GMASSTA");
+    -unity-text-align: upper-left;
+    margin-top: 42px;
+    left: 197px;
+}
+
+.dg_cloud {
+    top: 73px;
+    bottom: auto;
+    left: auto;
+    right: auto;
+    width: 1550px;
+    height: 774px;
+    position: absolute;
+    background-color: rgb(255, 198, 198);
+}
+
+.dg_character--show {
+    transition-duration: 1s;
+    transition-timing-function: ease-out-elastic;
+    transition-delay: 0.2s;
+}
+
+.dg_character--hide {
+    transition-duration: 0.5s;
+}
+
+.dg_background--show {
+    opacity: 1;
+    visibility: visible;
+    overflow: visible;
+    transition-duration: 0.5s;
+    display: flex;
+}
+
+.dg_background--hide {
+    transition-duration: 0.5s;
+    transition-delay: 0.4s;
+    opacity: 0;
+    overflow: hidden;
+    visibility: hidden;
+}
+
+.dg_cloud--show {
+    transition-delay: 0.7s;
+    transition-duration: 0.5s;
+    transition-timing-function: ease-out-elastic;
+    scale: 1 1;
+}
+
+.dg_cloud--hide {
+    transition-duration: 0.1s;
+    transition-delay: 0s;
+    scale: 0 0 0;
+    transition-timing-function: linear;
+}

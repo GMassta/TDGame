@@ -1,0 +1,4 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Content/Ui/Screens/Styles/Style_Dialog.uss?fileID=7433441132597879392&amp;guid=e15603f87f2e9cd46875de7de2124982&amp;type=3#Style_Dialog"/>
+    <_Content.Scripts.Ui.CustomUi.Dialog show="false" test-side="Right" name="Dialog" caption="" message="// Damp angle from current y-angle towards target y-angle         float yAngle = Mathf.SmoothDampAngle(transform.eulerAngles.y, target.eulerAngles.y, ref yVelocity, smooth);         // Position at the target         Vector3 position = target.position;         // Then offset by distance behind the new angle         position += Quaternion.Euler(0, yAngle, 0) * new Vector3(0, 0, -distance);         // Apply the position         transform.position = position;          // Look at the target         transform.LookAt(target);" style="transition-duration: 1.3s;"/>
+</ui:UXML>

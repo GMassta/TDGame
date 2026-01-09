@@ -1,0 +1,6 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Content/Ui/Screens/Styles/Ui_MiniLoaderStyle.uss?fileID=7433441132597879392&amp;guid=b7891a66d0a48c44e83ae9ffc13cdcb6&amp;type=3#Ui_MiniLoaderStyle" />
+    <ui:VisualElement style="flex-grow: 1; top: 0; left: 0; bottom: 0; right: 0; background-color: rgb(41, 41, 41); justify-content: flex-end;">
+        <ui:Label text="Лоадиж..." style="color: rgb(255, 255, 255); font-size: 45px; -unity-text-align: upper-center; -unity-font-definition: url(&quot;project://database/Assets/UI%20Toolkit/UnityThemes/UnityDefaultRuntimeTheme.tss?fileID=2230732570650464555&amp;guid=0e2bbb152e4958a40892cbaed91db0b4&amp;type=3#NotInter-Regular&quot;); bottom: 46px;" />
+    </ui:VisualElement>
+</ui:UXML>

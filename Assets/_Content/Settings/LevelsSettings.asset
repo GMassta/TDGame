@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5212b8d08a1489c9e7d059a079f37d8, type: 3}
+  m_Name: LevelsSettings
+  m_EditorClassIdentifier: Assembly-CSharp::_Content.Scripts.Settings.LevelsSettings
+  settings:
+  - name: Begining
+    levelFile:
+      m_AssetGUID: afa3c60b47f05fc42832fa1e74e81fed
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - name: Next Morning
+    levelFile:
+      m_AssetGUID: 7f2cb90494cca47459a529bbb1bf739b
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0

@@ -1,0 +1,15 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Content/Ui/Screens/Styles/Style_Editor.uss?fileID=7433441132597879392&amp;guid=f309e9d99c957734691091d879dc1bb9&amp;type=3" />
+    <ui:VisualElement name="Screen" picking-mode="Ignore" style="flex-grow: 1; align-items: center; justify-content: space-between;">
+        <ui:VisualElement name="Map" style="flex-grow: 1; background-color: rgba(255, 255, 255, 0); align-self: stretch; position: absolute; left: 0; top: 0; bottom: 0; right: 0;" />
+        <ui:VisualElement name="Ui" picking-mode="Ignore" style="flex-grow: 1; position: absolute; top: 0; left: 0; bottom: 0; right: 0; align-items: center;">
+            <ui:VisualElement name="LeftPanel" class="side_panel" style="flex-grow: 1; position: absolute; left: 0; bottom: 0; top: 0;" />
+            <ui:VisualElement name="RightPanel" class="side_panel" style="flex-grow: 1; top: 0; right: 0; bottom: 0; position: absolute;" />
+            <ui:VisualElement name="TopPanel" class="top_panel" style="top: 0; position: absolute; flex-direction: row; flex-grow: 1; justify-content: space-around;">
+                <ui:VisualElement name="CreateBtn" class="top_btn" style="background-image: url(&quot;project://database/Assets/_Content/CGI/Textures/Ui/Editor/newMap.png?fileID=2800000&amp;guid=3ef764ead0799ac408921493984654e3&amp;type=3#newMap&quot;);" />
+                <ui:VisualElement name="SaveBtn" class="top_btn" style="background-image: url(&quot;project://database/Assets/_Content/CGI/Textures/Ui/Editor/save.png?fileID=2800000&amp;guid=3a1bfd9a053859445bee2f880ae62b44&amp;type=3#save&quot;);" />
+                <ui:VisualElement name="LoadBtn" class="top_btn" style="background-image: url(&quot;project://database/Assets/_Content/CGI/Textures/Ui/Editor/load.png?fileID=2800000&amp;guid=6c93a3a142882cc48aac81560fa8fa1d&amp;type=3#load&quot;);" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

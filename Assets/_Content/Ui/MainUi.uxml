@@ -1,0 +1,6 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Content/Ui/Style.uss?fileID=7433441132597879392&amp;guid=647f7b3c9fcd3504ea2ab88255c41ddc&amp;type=3#Style" />
+    <Style src="project://database/Assets/_Content/Ui/Screens/Styles/Style_GameUi.uss?fileID=7433441132597879392&amp;guid=9c437a7c75506874aacf6c896ea58d98&amp;type=3#Style_GameUi" />
+    <ui:VisualElement name="layer1" picking-mode="Ignore" style="flex-grow: 1; position: absolute; top: 0; left: 0; bottom: 0; right: 0;" />
+    <ui:VisualElement name="layer2" picking-mode="Ignore" style="flex-grow: 1; position: absolute; left: 0; top: 0; bottom: 0; right: 0;" />
+</ui:UXML>

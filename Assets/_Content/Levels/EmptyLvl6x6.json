@@ -1,0 +1,47 @@
+{
+  "GridSize": 6,
+  "Tiles": 
+  [
+    {"X": 0, "Y": 0, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 1, "Y": 0, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 2, "Y": 0, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 3, "Y": 0, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 4, "Y": 0, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 5, "Y": 0, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+
+    {"X": 0, "Y": 1, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 1, "Y": 1, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 2, "Y": 1, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 3, "Y": 1, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 4, "Y": 1, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 5, "Y": 1, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+
+    {"X": 0, "Y": 2, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 1, "Y": 2, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 2, "Y": 2, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 3, "Y": 2, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 4, "Y": 2, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 5, "Y": 2, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+
+    {"X": 0, "Y": 3, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 1, "Y": 3, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 2, "Y": 3, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 3, "Y": 3, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 4, "Y": 3, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 5, "Y": 3, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+
+    {"X": 0, "Y": 4, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 1, "Y": 4, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 2, "Y": 4, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 3, "Y": 4, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 4, "Y": 4, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 5, "Y": 4, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+
+    {"X": 0, "Y": 5, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 1, "Y": 5, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 2, "Y": 5, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 3, "Y": 5, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 4, "Y": 5, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false},
+    {"X": 5, "Y": 5, "Type": 0, "View": 0, "Rotation":  0, "Mirror":  false}
+  ]
+}

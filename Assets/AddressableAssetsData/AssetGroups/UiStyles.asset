@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: UiStyles
+  m_EditorClassIdentifier: 
+  m_GroupName: UiStyles
+  m_GUID: 3fb6448eae3b8f7489e3b5a0ace7dfb2
+  m_SerializeEntries:
+  - m_GUID: 7ca6e80653da5c54bbd9d6e6559a7e5d
+    m_Address: Style_MainMenu
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9c437a7c75506874aacf6c896ea58d98
+    m_Address: Style_GameUi
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a0cadcf25422f9447a3433a39ce453c3
+    m_Address: Style_Loader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b7891a66d0a48c44e83ae9ffc13cdcb6
+    m_Address: Style_MiniLoader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e15603f87f2e9cd46875de7de2124982
+    m_Address: Style_Dialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f309e9d99c957734691091d879dc1bb9
+    m_Address: Style_Editor
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: f5eb9765d5286e344bab2bc3fa05412a, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 41f7654bf3b373749a0698884609ad31, type: 2}
+    - {fileID: 11400000, guid: 799222aa6de6543468ffb3b111bd8b91, type: 2}

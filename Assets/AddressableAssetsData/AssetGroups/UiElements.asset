@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: UiElements
+  m_EditorClassIdentifier: 
+  m_GroupName: UiElements
+  m_GUID: 16171bc8c8cf6114b935c4dafff88fcd
+  m_SerializeEntries:
+  - m_GUID: 0766b8a7d7c029444911996fa3273801
+    m_Address: Ui_LoadScreen
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1b8caf858b9d367448e26c4450321eaa
+    m_Address: Ui_MainMenu
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 94b95f0dbfacc8a4384aab5e3e6604ef
+    m_Address: Ui_MiniLoader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a18b9e98c3526584caf26e85009da8a3
+    m_Address: Ui_GameUi
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b7e22b35c0373204d87a105bf709bb5b
+    m_Address: Ui/MapButtons
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d1d0b185f05debd47bfd5c05237f7e9a
+    m_Address: Ui_Dialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d223a53426ad01d479f2de8fa5b1da2d
+    m_Address: Ui_Editor
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: f5eb9765d5286e344bab2bc3fa05412a, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 134163ee0e48d3e48af71cb743d340f9, type: 2}
+    - {fileID: 11400000, guid: 499dfc9f91ad6d8469b4eeafed9fa369, type: 2}

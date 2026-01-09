@@ -1,0 +1,98 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21bd21843a0d45e5976344615ab5603c, type: 3}
+  m_Name: GameDialog1
+  m_EditorClassIdentifier: Assembly-CSharp::_Content.Scripts.Settings.DialogSettings
+  Parts:
+  - Side: 0
+    Character: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
+    Caption:
+      m_TableReference:
+        m_TableCollectionName: GUID:738a304381435f0468909b2eb14784e9
+      m_TableEntryReference:
+        m_KeyId: 12300836864
+        m_Key: 
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    Message:
+      m_TableReference:
+        m_TableCollectionName: GUID:738a304381435f0468909b2eb14784e9
+      m_TableEntryReference:
+        m_KeyId: 248138162176
+        m_Key: 
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - Side: 0
+    Character: {fileID: 10915, guid: 0000000000000000f000000000000000, type: 0}
+    Caption:
+      m_TableReference:
+        m_TableCollectionName: GUID:738a304381435f0468909b2eb14784e9
+      m_TableEntryReference:
+        m_KeyId: 12300836864
+        m_Key: 
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    Message:
+      m_TableReference:
+        m_TableCollectionName: GUID:738a304381435f0468909b2eb14784e9
+      m_TableEntryReference:
+        m_KeyId: 248138162176
+        m_Key: 
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - Side: 1
+    Character: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+    Caption:
+      m_TableReference:
+        m_TableCollectionName: GUID:738a304381435f0468909b2eb14784e9
+      m_TableEntryReference:
+        m_KeyId: 12300836864
+        m_Key: 
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    Message:
+      m_TableReference:
+        m_TableCollectionName: GUID:738a304381435f0468909b2eb14784e9
+      m_TableEntryReference:
+        m_KeyId: 248138162176
+        m_Key: 
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - Side: 0
+    Character: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+    Caption:
+      m_TableReference:
+        m_TableCollectionName: GUID:738a304381435f0468909b2eb14784e9
+      m_TableEntryReference:
+        m_KeyId: 12300836864
+        m_Key: 
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    Message:
+      m_TableReference:
+        m_TableCollectionName: GUID:738a304381435f0468909b2eb14784e9
+      m_TableEntryReference:
+        m_KeyId: 248138162176
+        m_Key: 
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  references:
+    version: 2
+    RefIds: []

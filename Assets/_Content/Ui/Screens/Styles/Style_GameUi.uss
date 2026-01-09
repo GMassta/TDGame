@@ -1,0 +1,207 @@
+.cell_button {
+    position: absolute;
+    background-color: rgb(255, 255, 255);
+    width: 50px;
+    height: 50px;
+    border-top-left-radius: 60px;
+    border-top-right-radius: 60px;
+    border-bottom-right-radius: 60px;
+    border-bottom-left-radius: 60px;
+}
+
+.cell_line {
+    position: absolute;
+    background-color: rgb(255, 255, 255);
+    width: 10px;
+    height: 30px;
+    left: 23px;
+    top: 41px;
+}
+
+.cell_dot {
+    width: 4px;
+    height: 4px;
+    position: absolute;
+    top: 45px;
+    background-color: rgb(255, 255, 255);
+    border-top-left-radius: 100px;
+    border-top-right-radius: 100px;
+    border-bottom-right-radius: 100px;
+    border-bottom-left-radius: 100px;
+    left: -2px;
+}
+
+.window {
+    background-color: rgb(255, 255, 255);
+    border-top-left-radius: 19px;
+    border-top-right-radius: 19px;
+    border-bottom-right-radius: 19px;
+    border-bottom-left-radius: 19px;
+    margin-top: 115px;
+    margin-bottom: 130px;
+    margin-right: 0;
+    width: 502px;
+    align-items: stretch;
+    align-self: auto;
+}
+
+.window_caption {
+    -unity-text-align: upper-center;
+    font-size: 31px;
+}
+
+.unity-scroll-view__content-container {
+    margin-left: 15px;
+    margin-right: 22px;
+}
+
+.buy_tower_button {
+    background-color: rgb(222, 222, 222);
+    height: 160px;
+    border-top-left-radius: 14px;
+    border-top-right-radius: 14px;
+    border-bottom-right-radius: 14px;
+    border-bottom-left-radius: 14px;
+    margin-bottom: 18px;
+    align-items: flex-start;
+    align-self: stretch;
+}
+
+.buy_tower_icon {
+    width: 160px;
+    height: 160px;
+    align-items: auto;
+    background-color: rgb(147, 147, 147);
+    background-image: url("project://database/Assets/UI%20Toolkit/UnityThemes/UnityDefaultRuntimeTheme.tss?fileID=3506167780502562645&guid=0e2bbb152e4958a40892cbaed91db0b4&type=3#console.erroricon@2x");
+    border-top-left-radius: 14px;
+    border-bottom-left-radius: 14px;
+}
+
+.hide_window {
+    transition-duration: 0.3s, 0.3s, 0s;
+    scale: 0 0;
+    transition-property: scale, transform-origin, visibility;
+    visibility: hidden;
+    transform-origin: left;
+    transition-delay: 0s, 0s, 0.3s;
+}
+
+.show_window {
+    visibility: visible;
+    scale: 1 1;
+    transform-origin: center;
+    transition-property: visibility, scale, transform-origin;
+    transition-duration: 0s, 0.3s, 0.3s;
+    transition-delay: 0s, 0s, 0.1s;
+}
+
+.tower_shop_frame {
+    align-self: auto;
+    align-items: center;
+    align-content: stretch;
+    padding-top: 16px;
+}
+
+.tower_shop_btn {
+    width: 150px;
+    height: 150px;
+    flex-grow: 0;
+    flex-shrink: 0;
+}
+
+.iwt_caption {
+    font-size: 41px;
+    -unity-font-style: bold;
+    -unity-font-definition: url("project://database/Assets/_Content/CGI/Fonts/GMASSTA.OTF?fileID=12800000&guid=29952aa99d47d394c9a53a907bb60d05&type=3#GMASSTA");
+    color: rgb(255, 255, 255);
+}
+
+.iwt_background {
+    background-color: rgb(41, 41, 41);
+}
+
+.tb_caption {
+    font-size: 23px;
+    color: rgb(255, 255, 255);
+    -unity-font-definition: url("project://database/Assets/_Content/CGI/Fonts/GMASSTA.OTF?fileID=12800000&guid=29952aa99d47d394c9a53a907bb60d05&type=3#GMASSTA");
+    -unity-text-align: upper-right;
+    position: absolute;
+    right: 3px;
+    bottom: 0;
+}
+
+.tb_background {
+    width: 150px;
+    height: 150px;
+    background-color: rgb(68, 68, 68);
+    border-top-left-radius: 11px;
+    border-top-right-radius: 11px;
+    border-bottom-right-radius: 11px;
+    border-bottom-left-radius: 11px;
+}
+
+.tb_icon {
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    position: absolute;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.tb_disable {
+    overflow: hidden;
+    visibility: visible;
+    display: flex;
+    opacity: 1;
+    background-color: rgb(53, 63, 72);
+    -unity-background-image-tint-color: rgba(60, 85, 99, 0.4);
+    color: rgb(89, 102, 109);
+}
+
+.popup_bg {
+    background-color: rgba(42, 46, 49, 0.72);
+}
+
+.popup_window {
+    background-color: rgb(168, 168, 168);
+    border-top-left-radius: 17px;
+    border-top-right-radius: 17px;
+    border-bottom-right-radius: 17px;
+    border-bottom-left-radius: 17px;
+}
+
+.popup_label--caption {
+    font-size: 43px;
+    -unity-font-definition: url("project://database/Assets/_Content/CGI/Fonts/GMASSTA.OTF?fileID=12800000&guid=29952aa99d47d394c9a53a907bb60d05&type=3#GMASSTA");
+    -unity-text-align: upper-center;
+    -unity-font-style: normal;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    color: rgb(35, 41, 47);
+}
+
+.popup_button {
+    background-color: rgb(25, 69, 97);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    color: rgb(234, 234, 234);
+    font-size: 28px;
+    -unity-font-definition: url("project://database/Assets/_Content/CGI/Fonts/GMASSTA.OTF?fileID=12800000&guid=29952aa99d47d394c9a53a907bb60d05&type=3#GMASSTA");
+    width: 300px;
+    border-bottom-width: 8px;
+    border-bottom-color: rgba(47, 47, 47, 0.68);
+    border-left-color: rgba(47, 47, 47, 0.68);
+    border-right-color: rgba(47, 47, 47, 0.68);
+    border-top-color: rgba(47, 47, 47, 0.68);
+}
+
+.popup_button:active {
+    background-color: rgb(48, 97, 128);
+    scale: 0.95 0.95;
+    transition-duration: 0.05s;
+    transition-timing-function: linear;
+    border-bottom-width: 1px;
+}

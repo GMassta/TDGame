@@ -1,0 +1,26 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Content/Ui/Screens/Styles/Style_GameUi.uss?fileID=7433441132597879392&amp;guid=9c437a7c75506874aacf6c896ea58d98&amp;type=3"/>
+    <Style src="project://database/Assets/_Content/Ui/Screens/Styles/Style_Dialog.uss?fileID=7433441132597879392&amp;guid=e15603f87f2e9cd46875de7de2124982&amp;type=3"/>
+    <ui:VisualElement style="flex-grow: 1;">
+        <ui:VisualElement name="GameUi" picking-mode="Ignore" style="flex-grow: 1; position: absolute; top: 0; bottom: 0; left: 0; right: 0;">
+            <ui:VisualElement name="Map" style="flex-grow: 1; position: absolute; top: 0; left: 4px; bottom: 0; right: -3px;"/>
+            <ui:VisualElement name="Shop" style="flex-grow: 1; width: 175px; height: -84px;">
+                <ui:VisualElement enabled="true" class="tower_shop_frame" style="flex-grow: 1; background-color: rgb(77, 96, 103);">
+                    <_Content.Scripts.Ui.CustomUi.TowerButton name="TowerButton" current-value="100" icon-sprite="project://database/Resources/unity_builtin_extra?fileID=10915&amp;guid=0000000000000000f000000000000000&amp;type=0#DropdownArrow"/>
+                    <_Content.Scripts.Ui.CustomUi.TowerButton name="TowerButton" current-value="150" icon-sprite="project://database/Resources/unity_builtin_extra?fileID=10901&amp;guid=0000000000000000f000000000000000&amp;type=0#Checkmark"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="Resources" picking-mode="Ignore" style="flex-grow: 1; position: absolute; top: 0; right: 0; left: 0; align-items: flex-end;">
+                <_Content.Scripts.Ui.CustomUi.IconWithNum icon="project://database/Resources/unity_builtin_extra?fileID=10901&amp;guid=0000000000000000f000000000000000&amp;type=0#Checkmark" icon-sprite="project://database/Resources/unity_builtin_extra?fileID=10911&amp;guid=0000000000000000f000000000000000&amp;type=0#InputFieldBackground" name="Money"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="PopUp" picking-mode="Ignore" style="flex-grow: 1; position: absolute; top: 0; bottom: 0; left: 0; right: 0; display: none;">
+            <ui:VisualElement name="Background" class="popup_bg" style="flex-grow: 1; position: absolute; width: 100%; height: 100%;"/>
+            <ui:VisualElement name="GameOver" class="popup_window" style="width: 800px; height: 500px; opacity: 1; bottom: 30%; position: absolute; align-self: center; left: auto; right: auto;">
+                <ui:Label text="GameOver" class="popup_label--caption"/>
+                <ui:VisualElement style="flex-grow: 1;"/>
+                <ui:Button text="Exit" name="ExitButton" class="popup_button--exit popup_button" style="align-self: center; margin-bottom: 26px;"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

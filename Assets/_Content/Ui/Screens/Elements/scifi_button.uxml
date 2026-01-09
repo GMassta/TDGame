@@ -1,0 +1,8 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Content/Ui/Screens/Styles/Style_GameUi.uss?fileID=7433441132597879392&amp;guid=9c437a7c75506874aacf6c896ea58d98&amp;type=3#Style_GameUi" />
+    <ui:VisualElement name="CellDot" picking-mode="Ignore" class="cell_dot" style="flex-grow: 1; top: -3px; left: -2px;">
+        <ui:VisualElement picking-mode="Ignore" name="CellLine" class="cell_line" style="flex-grow: 1; height: 48px; width: 1px; position: absolute; top: -47px; left: 2px;">
+            <ui:VisualElement name="CellButton" class="cell_button" style="flex-grow: 1; top: -48px; left: -24px;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
